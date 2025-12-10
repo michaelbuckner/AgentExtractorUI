@@ -1,0 +1,6 @@
+{
+  "scope": "x_snc_ai_agent_doc",
+  "scopeId": "1047e5242bf5b65053a3f76dce91bfcf",
+  "name": "Ai Agent Doc",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}

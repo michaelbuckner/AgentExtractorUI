@@ -1,0 +1,22 @@
+{
+    "name": "x-snc-ai-agent-doc",
+    "version": "1.0.0",
+    "description": "[BUILD AGENT GENERATED]:  An application that allows users to select AI Agents or Agentic Workflows and generate comprehensive documentation using the AIAgentDocumentationGenerator script include",
+    "license": "UNLICENSED",
+    "scripts": {
+        "build": "now-sdk build",
+        "deploy": "now-sdk install",
+        "transform": "now-sdk transform",
+        "types": "now-sdk dependencies"
+    },
+    "devDependencies": {
+        "@servicenow/sdk": "4.1.0",
+        "@servicenow/glide": "26.0.1",
+        "eslint": "8.50.0",
+        "@servicenow/eslint-plugin-sdk-app-plugin": "4.1.0"
+    },
+    "dependencies": {
+        "react": "18.2.0",
+        "react-dom": "18.2.0"
+    }
+}

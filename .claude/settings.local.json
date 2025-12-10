@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat:*)",
+      "Bash(node create-fluent-script-includes.js:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
